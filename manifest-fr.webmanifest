@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Mes prières (BETA)",
+  "short_name": "Mes prières",
+  "description": "Espace personnel de prière. Version bêta.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdf8",
+  "theme_color": "#182331",
+  "icons": [
+    {
+      "src": "exterior_icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "exterior_icon-512%20(1).png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

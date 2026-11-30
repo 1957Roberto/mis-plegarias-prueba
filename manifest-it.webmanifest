@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Le mie preghiere (BETA)",
+  "short_name": "Le mie preghiere",
+  "description": "Spazio personale di preghiera. Versione beta.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdf8",
+  "theme_color": "#182331",
+  "icons": [
+    {
+      "src": "exterior_icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "exterior_icon-512%20(1).png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

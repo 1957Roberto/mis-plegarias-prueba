@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Minhas orações (BETA)",
+  "short_name": "Minhas orações",
+  "description": "Espaço pessoal de oração. Versão beta.",
+  "lang": "pt",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdf8",
+  "theme_color": "#182331",
+  "icons": [
+    {
+      "src": "exterior_icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "exterior_icon-512%20(1).png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
