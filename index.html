@@ -116,15 +116,15 @@
 <div class="card" id="freeSecurity" hidden><h3 data-i="vaultHeading">Seguridad de acceso</h3><p data-i="vaultExplain"></p><button class="btn primary" id="enableVault" data-i="enableVault">Activar protección cifrada</button></div><div class="card" id="pilotBackupCard" style="margin-top:14px;display:grid;gap:10px">
 <h3 data-i="bkTitle" style="margin:0">Respaldo local cifrado</h3>
 <p data-i="bkIntro">Guardá una copia cifrada de tus plegarias y agradecimientos. Conservá el archivo y su contraseña por separado.</p>
-<button class="btn primary" data-i="bkExport" id="bkExport" type="button">Crear copia de seguridad</button>
-<button class="btn" data-i="bkImport" id="bkImport" type="button">Restaurar copia de seguridad</button>
+<button class="btn primary" data-i="bkExport" id="bkExport" type="button">Guardar mis plegarias</button><p class="muted" data-i="bkSaveHint"></p>
+<button class="btn" data-i="bkImport" id="bkImport" type="button">Recuperar mis plegarias</button><p class="muted" data-i="bkRecoverHint"></p>
 <input accept=".json,application/json" hidden="" id="bkFile" type="file"/>
 <div hidden="" id="bkPanel">
-<p id="bkHelp"></p>
+<button class="btn" id="bkFind" data-i="bkFind" type="button" hidden></button><p id="bkChosen"></p><div id="bkPasswordWrap"><p id="bkHelp"></p>
 <label data-i="bkPassword" for="bkPassword">Contraseña del respaldo</label>
 <input autocomplete="off" id="bkPassword" style="display:block;width:100%;padding:12px;font:inherit;border:1px solid #cbbda9;border-radius:12px;margin:8px 0" type="password"/>
 <div id="bkConfirmWrap"><label data-i="bkConfirm" for="bkConfirm">Confirmar contraseña</label><input autocomplete="off" id="bkConfirm" style="display:block;width:100%;padding:12px;font:inherit;border:1px solid #cbbda9;border-radius:12px;margin:8px 0" type="password"/></div>
-<button class="btn primary" data-i="bkExport" id="bkExecute" type="button">Crear copia de seguridad</button>
+</div><button class="btn" id="bkChange" data-i="bkChange" type="button" hidden></button><p id="bkOld" data-i="bkOld" hidden></p><button class="btn primary" data-i="bkExport" id="bkExecute" type="button">Crear copia de seguridad</button>
 <button class="btn" data-i="cancel" id="bkCancel" type="button">Cancelar</button>
 </div><p aria-live="polite" id="bkStatus" role="status"></p></div>
 <div class="card" id="feedbackCard" style="margin-top:14px;display:grid;gap:12px;">
@@ -183,4 +183,4 @@
 </div></section>
 </main>
 <footer class="footer"><strong data-i="invite">Invitación opcional</strong><p data-i="channel">Reflexiones y mensajes de esperanza: El pastor terrenal que continúa (WhatsApp).</p><p><a class="channel-link" data-i="channelOpen" href="https://whatsapp.com/channel/0029VbCs8jo3wtb4uWKIyX2p" rel="noopener noreferrer" target="_blank">Visitar el canal de WhatsApp</a></p><p data-i="noads">Sin anuncios · Sin cuentas · Sin compartir plegarias</p></footer></div>
-<dialog id="pinRecoveryDialog"></dialog><script src="app.js?v=beta5"></script></body></html>
+<dialog id="pinRecoveryDialog"></dialog><script src="app.js?v=beta6"></script></body></html>
