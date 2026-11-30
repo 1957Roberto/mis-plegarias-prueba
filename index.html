@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta content="#182331" name="theme-color"/><title>Mis plegarias</title><style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#202b38;background:#f7f4ec}*{box-sizing:border-box}body{margin:0}.app{max-width:740px;margin:auto;min-height:100dvh;background:#fffdf8;box-shadow:0 0 30px #15223412}.hero{background:linear-gradient(160deg,#182638,#31465b 65%,#a76c36);color:#fff7e5;text-align:center;padding:38px 22px 30px}.logo{width:132px;height:132px;display:block;margin:0 auto 10px}.hero h1{font-family:Georgia,serif;font-weight:400;font-style:italic;font-size:clamp(35px,7vw,52px);margin:8px 0}.hero p{margin:8px auto;line-height:1.45}.tagline-fixed{font-size:clamp(11px,2.9vw,16px)}.tagline-fixed span{display:block;white-space:nowrap}.content{padding:22px;display:grid;gap:14px}.btn{appearance:none;border:1px solid #c6a268;border-radius:16px;min-height:54px;padding:13px 17px;font-size:17px;font-weight:650;background:#fffdf8;color:#25303b;cursor:pointer;text-align:center}.btn.primary{background:linear-gradient(#ffe5a0,#e8af47);border-color:#dfac4e;color:#1c2631}.btn.small{min-height:42px;font-size:14px}.btn:focus-visible,textarea:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d7a244;outline-offset:2px}.btn.danger{color:#a12424;border-color:#cf8d8d}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.row>*{flex:1}.top{display:flex;align-items:center;justify-content:space-between;gap:10px}.muted{color:#63717e;font-size:14px;line-height:1.45}.card{border:1px solid #e4d9c8;border-radius:15px;padding:15px;background:#fff}.card p{white-space:pre-wrap;overflow-wrap:anywhere}h2{margin:4px 0 8px;font-size:23px}label{font-weight:600}textarea{width:100%;min-height:180px;resize:vertical;border:1px solid #cbbda9;border-radius:14px;padding:15px;font:17px/1.5 inherit;background:white}select{width:100%;padding:12px;border-radius:12px;border:1px solid #cbbda9;font-size:17px;background:white}.hidden{display:none!important}.footer{border-top:1px solid #e8dfd1;padding:20px 22px 35px;color:#65717c;font-size:13px}.footer a{color:#314b69}.pill{font-size:12px;padding:5px 9px;border-radius:30px;background:#f1eadc;color:#6c522b}.note{background:#f9f0dc;border-left:4px solid #dfb35b;padding:12px;border-radius:8px;font-size:14px;line-height:1.5}.list{display:grid;gap:12px}.entry{width:100%;text-align:left;cursor:pointer}.entry p{margin-bottom:0;max-height:4.5em;overflow:hidden}.toolbar{display:flex;justify-content:space-between;gap:10px;align-items:center}.toolbar button{flex:0 0 auto}button:disabled{opacity:.45;cursor:not-allowed}
+.channel-link{display:inline-block;color:#f5cf80;font-weight:700;text-underline-offset:4px;padding:8px 0} #pinSetupPanel label{display:block;margin-top:12px}#pinSetupPanel input{display:block;width:100%;padding:12px;font:inherit;border:1px solid #cbbda9;border-radius:12px;margin:6px 0 12px}#pinSetupPanel .btn{margin-top:8px} 
+.btn{font-size:1.0625rem}.btn.small,.muted,.note{font-size:.875rem}h2{font-size:1.4375rem}textarea{font:inherit;line-height:1.5}select{font-size:1.0625rem}.footer{font-size:.8125rem}.pill{font-size:.75rem}#pilotGate .logo{width:96px;height:96px}
+</style><style>[hidden]{display:none!important}input,textarea,select{color:#202b38;background:white}#pilotGate{max-width:620px;margin:auto;padding:24px;background:#fffdf8;min-height:100vh}#pilotGate label{display:block;margin-top:12px}#pilotGate input{width:100%;padding:12px;font:inherit;border:1px solid #cbbda9;border-radius:12px;margin:5px 0 10px}#pilotGate button{display:block;width:100%;margin:8px 0}#pilotRecoveryCode{font-family:monospace;overflow-wrap:anywhere;user-select:all}#pilotStatus{overflow-wrap:anywhere}.hero .btn{color:#25303b}#pilotPinForm label{display:block;margin-top:12px}#pilotPinForm input{display:block;width:100%;padding:12px;font:inherit;border:1px solid #cbbda9;border-radius:12px;margin:6px 0 12px}#pilotPinForm .btn{margin-top:8px}@media print{body.print-recovery>*:not(#pilotGate){display:none!important}body.print-recovery #pilotGate>*:not(#pilotRecovery){display:none!important}body.print-recovery #pilotRecovery>*:not(#recoveryCard){display:none!important}body.print-recovery #pilotGate{max-width:none;min-height:0;padding:0}body.print-recovery #recoveryCard{border:2px solid #333;padding:20px;color:#000;background:#fff;break-inside:avoid}body.print-recovery #pilotRecoveryCode{font-size:18px;line-height:1.7}}</style><meta content="yes" name="apple-mobile-web-app-capable"/><meta content="default" name="apple-mobile-web-app-status-bar-style"/><meta content="Mis plegarias" name="apple-mobile-web-app-title"/><link href="icon-192.png" rel="icon" type="image/png"/><link href="manifest.webmanifest" rel="manifest"/><link href="exterior_icon-180.png"rel="apple-touch-icon" sizes="180x180"/><meta content="yes" name="mobile-web-app-capable"/><meta content="noindex,nofollow" name="robots"/>
+<script>
+(function () {
+  const lang = (navigator.language || 'es')
+    .toLowerCase().split('-')[0];
+
+  const names = {
+    es: 'Mis plegarias',
+    en: 'My prayers',
+    pt: 'Minhas orações',
+    fr: 'Mes prières',
+    it: 'Le mie preghiere',
+    de: 'Meine Gebete'
+  };
+
+  const selected = names[lang] ? lang : 'es';
+
+  const manifest = document.querySelector('link[rel="manifest"]');
+  if (manifest) {
+    manifest.href = selected === 'es'
+      ? './manifest.webmanifest'
+      : './manifest-' + selected + '.webmanifest';
+  }
+
+  const appleTitle = document.querySelector('meta[name="apple-mobile-web-app-title"]');
+  if (appleTitle) {
+    appleTitle.content = names[selected];
+  }
+
+  document.title = names[selected];
+})();
+</script>
+</head><body>
+<div id="pilotGate"><header class="hero"><img alt="" class="logo" onerror="this.hidden=true" src="logo-interior.png"/><h1 data-i="name">Mis plegarias</h1><p data-i="sec270_0">Espacio personal de oración</p></header><p class="note releasePreviewNotice" hidden=""></p><p class="note"><strong data-i="sec270_1">Privacidad local.</strong> <span data-i="sec270_2">Tus registros se protegen en este dispositivo. Conservá tu contraseña y el código de recuperación.</span></p><label data-i="language" for="gateLanguage">Idioma</label><select id="gateLanguage" style="margin:8px 0 12px;"><option value="es">Español</option><option value="en">English</option><option value="pt">Português</option><option value="fr">Français</option><option value="it">Italiano</option><option value="de">Deutsch</option><option value="auto">Automático / Device</option></select><p data-i="sec270_3" id="pilotStatus" role="status">Comprobando almacenamiento…</p>
+<section hidden id="welcome"><h2 data-i="welcomeTitle">¡Bienvenido!</h2><p data-i="welcomeText">Un lugar para guardar tus peticiones, recordar las respuestas de Dios y expresar tu gratitud.</p><button class="btn primary" id="welcomeStart" data-i="welcomeStart">Comenzar</button><p class="muted" data-i="freeNotice">Sin contraseña, quien tenga acceso al dispositivo podría leer tus registros. Activá la protección desde Configuración.</p></section><section hidden="" id="pilotSetup"><h2 data-i="sec270_4">Crear bóveda cifrada</h2><p data-i="sec270_5">Elegí una contraseña de al menos 12 caracteres. Si hay registros anteriores, podrás copiarlos sin borrarlos.</p><label data-i="sec270_6" for="pilotPass1">Contraseña de la bóveda</label><input autocapitalize="none" autocomplete="off" id="pilotPass1" spellcheck="false" type="password"/><label style="display:flex;align-items:center;gap:8px;margin:4px 0 12px;font-weight:400;font-size:14px;cursor:pointer;"><input data-reveal="pilotPass1" style="width:auto;margin:0;" type="checkbox"/><span data-i="showPassword286">Mostrar contraseña</span></label><label data-i="sec270_7" for="pilotPass2">Confirmar contraseña</label><input autocapitalize="none" autocomplete="off" id="pilotPass2" spellcheck="false" type="password"/><label style="display:flex;align-items:center;gap:8px;margin:4px 0 12px;font-weight:400;font-size:14px;cursor:pointer;"><input data-reveal="pilotPass2" style="width:auto;margin:0;" type="checkbox"/><span data-i="showPassword286">Mostrar contraseña</span></label><button class="btn primary" data-i="sec270_8" id="pilotCreate">Crear bóveda</button><button class="btn" id="cancelEnable" data-i="cancel" hidden>Cancelar</button></section>
+<section hidden="" id="pilotRecovery"><h2 data-i="sec270_9">Código de recuperación</h2><p data-i="sec270_10">Guardá el código fuera de la aplicación antes de continuar.</p><div class="card" id="recoveryCard"><h3 data-i="sec270_11">Mis plegarias · Tarjeta de recuperación</h3><small id="recoveryIdentity"></small><p id="pilotRecoveryCode"></p><p data-i="sec270_12">Guardá este código en un lugar privado, separado del dispositivo. Permite recuperar la bóveda si olvidás la contraseña. No lo compartas.</p></div><button class="btn" data-i="sec270_13" id="printRecovery">Imprimir tarjeta</button><button class="btn" data-i="sec270_14" id="downloadRecovery">Guardar tarjeta (texto sin cifrar)</button><p class="muted" data-i="sec270_15">Si guardás el archivo, cualquiera que tenga acceso a él podrá leer el código. No lo guardes en una carpeta compartida ni sincronizada.</p><label data-i="sec270_16" for="pilotAckCode">Volvé a introducir el código de recuperación</label><input autocomplete="off" id="pilotAckCode"/><button class="btn primary" data-i="sec270_17" id="pilotAck">Confirmar y cerrar bóveda</button></section>
+<section hidden="" id="pilotLocked"><h2 data-i="sec270_18">Acceso protegido</h2><label data-i="sec270_6" for="pilotPass">Contraseña de la bóveda</label><input autocapitalize="none" autocomplete="off" id="pilotPass" spellcheck="false" type="password"/><label style="display:flex;align-items:center;gap:8px;margin:4px 0 12px;font-weight:400;font-size:14px;cursor:pointer;"><input data-reveal="pilotPass" style="width:auto;margin:0;" type="checkbox"/><span data-i="showPassword286">Mostrar contraseña</span></label><button class="btn primary" data-i="sec270_19" id="pilotUnlock">Desbloquear</button><button class="btn" data-i="sec270_20" id="pilotRecover">Olvidé la contraseña</button><button class="btn" data-i="sec270_21" id="forgotPinLocked">Olvidé mi PIN</button></section>
+<section hidden="" id="pilotPinGate"><h2 data-i="sec270_22">Acceso rápido con PIN</h2><p id="pilotPinHint"></p><label data-i="sec270_23" for="pilotPinInput">Código personal</label><input autocomplete="off" id="pilotPinInput" inputmode="numeric" type="password"/><button class="btn primary" data-i="sec270_19" id="pilotPinUnlock">Desbloquear</button><button class="btn" data-i="sec270_24" id="pilotPinFull">Usar contraseña de la bóveda</button><button class="btn" data-i="sec270_21" id="forgotPinQuick">Olvidé mi PIN</button></section><section hidden="" id="forgotPinPanel"><h2 data-i="sec270_25">Restablecer código personal</h2><p data-i="sec270_26">Si olvidaste tu PIN, podés elegir uno nuevo con la contraseña de la bóveda. Tus registros se conservarán.</p><label data-i="sec270_27" for="forgotPinPassword">Contraseña de la bóveda</label><input autocapitalize="none" autocomplete="off" id="forgotPinPassword" spellcheck="false" type="password"/><label style="display:flex;align-items:center;gap:8px;margin:4px 0 12px;font-weight:400;font-size:14px;cursor:pointer;"><input data-reveal="forgotPinPassword" style="width:auto;margin:0;" type="checkbox"/><span data-i="showPassword286">Mostrar contraseña</span></label><label data-i="sec270_28" for="forgotPinLength">Cantidad de dígitos del nuevo PIN</label><select id="forgotPinLength"><option data-i="sec270_29" value="4">4 dígitos</option><option data-i="sec270_30" value="6">6 dígitos</option></select><label data-i="sec270_31" for="forgotPinNew">Nuevo PIN</label><input autocomplete="off" id="forgotPinNew" inputmode="numeric" maxlength="4" type="password"/><label data-i="sec270_32" for="forgotPinConfirm">Confirmar nuevo PIN</label><input autocomplete="off" id="forgotPinConfirm" inputmode="numeric" maxlength="4" type="password"/><button class="btn primary" data-i="sec270_33" id="forgotPinDo">Restablecer PIN</button><button class="btn" data-i="sec270_34" id="forgotPinPass">Olvidé también la contraseña</button><button class="btn" data-i="sec270_35" id="forgotPinCancel">Cancelar</button></section><section hidden="" id="pilotReset"><h2 data-i="sec270_36">Recuperar acceso</h2><label data-i="sec270_37" for="pilotResetCode">Código de recuperación</label><input autocomplete="off" id="pilotResetCode"/><label data-i="sec270_38" for="pilotResetPass">Nueva contraseña</label><input autocapitalize="none" autocomplete="off" id="pilotResetPass" spellcheck="false" type="password"/><label style="display:flex;align-items:center;gap:8px;margin:4px 0 12px;font-weight:400;font-size:14px;cursor:pointer;"><input data-reveal="pilotResetPass" style="width:auto;margin:0;" type="checkbox"/><span data-i="showPassword286">Mostrar contraseña</span></label><label data-i="sec270_39" for="pilotResetConfirm">Confirmar nueva contraseña</label><input autocapitalize="none" autocomplete="off" id="pilotResetConfirm" spellcheck="false" type="password"/><label style="display:flex;align-items:center;gap:8px;margin:4px 0 12px;font-weight:400;font-size:14px;cursor:pointer;"><input data-reveal="pilotResetConfirm" style="width:auto;margin:0;" type="checkbox"/><span data-i="showPassword286">Mostrar contraseña</span></label><button class="btn primary" data-i="sec270_40" id="pilotResetDo">Restablecer contraseña</button><button class="btn" data-i="sec270_35" id="pilotResetCancel">Cancelar</button></section></div><div class="app" hidden="" id="pilotApp" inert=""><header class="hero"><img alt="" class="logo" onerror="this.hidden=true" src="logo-interior.png"/><h1 data-i="name">Mis plegarias</h1><p class="tagline-fixed"><span id="taglineFirst">Mis peticiones y</span><span id="taglineSecond">agradecimientos a Dios.</span></p><p data-i="sec270_50">Seguridad local</p><button class="btn small" data-i="sec270_51" hidden="" id="pilotQuickLock">Bloquear con PIN</button> <button class="btn small" data-i="sec270_52" id="pilotLock">Cerrar y bloquear</button></header><main class="content"><p class="note" data-i="sec270_53">Tus registros permanecen en este dispositivo.</p><p class="note releasePreviewNotice" hidden=""></p>
+<section id="home">
+<div class="content" style="padding:0">
+<button class="btn primary" data-i="new" id="new">＋ Nueva plegaria</button>
+<button class="btn" data-i="my" id="all">Mis plegarias</button>
+<button class="btn" id="answered">
+<strong data-i="answered">Peticiones atendidas</strong>
+<span data-i="answeredDesc" style="display:block;font-size:0.85em;font-weight:normal;margin-top:5px;">
+        Recuerda las respuestas de Dios a tus plegarias.
+      </span>
+</button>
+<button class="btn" id="gratitudes">
+<strong data-i="gratitudesTitle">Agradecimientos espontáneos</strong>
+<span data-i="gratitudesDesc" style="display:block;font-size:0.85em;font-weight:normal;margin-top:5px;">
+        Agradece a Dios por las bendiciones recibidas, aun sin haberlas pedido.
+      </span>
+</button>
+<button class="btn" data-i="settings" id="settings">Configuración</button>
+</div>
+</section>
+<section class="hidden" id="editor"><div class="top"><h2 data-i="write">Escribir una plegaria</h2><button class="btn small" data-back="" data-i="back">Volver</button></div><p class="muted" data-i="dictate">También podés usar el micrófono del teclado de tu dispositivo para dictar.</p><textarea data-placeholder="placeholder" id="body" maxlength="20000" placeholder="Escribí aquí..."></textarea><div class="row" style="margin-top:12px"><button class="btn primary" data-i="save" id="save">Guardar</button><button class="btn" data-back="" data-i="cancel">Cancelar</button></div></section>
+<section class="hidden" id="gratitudeEditor">
+<div class="top">
+<h2 data-i="gratitudesTitle">Agradecimientos espontáneos</h2>
+<button class="btn small" data-back="" data-i="back">Volver</button>
+</div>
+<div style="margin-bottom:15px;">
+<label data-i="gratitudeTitleLabel" for="gratitudeTitle">Título</label>
+<input data-placeholder="gratitudeTitlePlaceholder" id="gratitudeTitle" placeholder="Motivo de gratitud" style="display:block;width:100%;box-sizing:border-box;padding:12px;font:inherit;border:1px solid #cbbda9;border-radius:12px;margin-top:5px;" type="text"/>
+</div>
+<div style="margin-bottom:15px;">
+<label data-i="gratitudeDateLabel" id="gratitudeDateLabel">Fecha</label>
+<input id="gratitudeDate" type="hidden"/>
+<div aria-labelledby="gratitudeDateLabel" role="group" style="display:flex;gap:6px;margin-top:5px;">
+<select id="gratitudeDay" style="flex:1;min-width:0;"></select>
+<select id="gratitudeMonth" style="flex:2;min-width:0;"></select>
+<select id="gratitudeYear" style="flex:1.3;min-width:0;"></select>
+</div>
+</div>
+<div style="margin-bottom:15px;">
+<label data-i="gratitudeTextLabel" for="gratitudeText">Mi agradecimiento a Dios</label>
+<textarea data-placeholder="gratitudeTextPlaceholder" id="gratitudeText" maxlength="20000" placeholder="Hoy quiero agradecer a Dios por..." style="margin-top:5px;"></textarea>
+</div>
+<button class="btn primary" data-i="gratitudeSave" id="saveGratitude">Guardar agradecimiento</button>
+<button class="btn hidden" data-i="cancelGratitudeEdit" id="cancelGratitudeEdit">Cancelar edición</button>
+<button class="btn" data-i="gratitudeView" id="viewGratitudes">Ver mis agradecimientos</button>
+</section>
+<section class="hidden" id="gratitudeList">
+<div class="top">
+<h2 data-i="gratitudeListTitle">Mis agradecimientos</h2>
+<button class="btn small" data-i="back" id="backGratitudes">Volver</button>
+</div>
+<div class="list" id="gratitudeItems"></div>
+</section>
+<section class="hidden" id="listing"><div class="top"><h2 id="listTitle"></h2><button class="btn small" data-back="" data-i="back">Volver</button></div>
+<button class="btn" data-i="viewAllFull" id="verTodas">Ver todas completas</button>
+<div class="list" id="items"></div></section>
+<section class="hidden" id="detail"><div class="top"><h2 data-i="prayer">Plegaria</h2><button class="btn small" data-i="back" id="backList">Volver</button></div><div class="card"><div class="toolbar"><span class="muted" id="detailDate"></span><span class="pill" id="detailStatus"></span></div><p id="detailText"></p><div class="hidden" id="detailThanks"><strong data-i="gratitude">Agradecimiento</strong><p id="thanksText"></p></div></div><div class="row" style="margin-top:14px"><button class="btn" data-i="edit" id="edit">Editar</button><button class="btn primary" data-i="mark" id="toggle">Marcar atendida</button></div>
+<div class="hidden" id="thanksForm"><p data-i="gratitudePrompt">¿Querés añadir un agradecimiento? (Opcional)</p><textarea id="thanksInput" style="min-height:100px"></textarea><button class="btn primary" data-i="save" id="saveThanks">Guardar</button></div><button class="btn danger" data-i="delete" id="delete" style="margin-top:14px">Eliminar plegaria</button><button class="btn" data-i="share" id="shareOpen" style="margin-top:14px;width:100%">Compartir</button><div aria-label="Vista previa" class="card hidden" id="sharePreview" style="margin-top:14px">
+<h2 data-i="sharePreview">Vista previa del mensaje</h2>
+<p id="shareText" style="white-space:pre-wrap;overflow-wrap:anywhere"></p>
+<label style="display:flex;gap:10px;align-items:flex-start;margin:12px 0"><input id="shareInvitation" type="checkbox"/><span data-i="shareInvite">Incluir invitación a conocer Mis plegarias</span></label>
+<label style="display:flex;gap:10px;align-items:flex-start;margin:12px 0"><input id="shareConsent" type="checkbox"/><span data-i="shareConfirm">Revisé el texto y deseo compartirlo</span></label>
+<div class="row"><button class="btn primary" data-i="shareSend" disabled="" id="shareSend">Compartir ahora</button><button class="btn" data-i="cancel" id="shareClose">Cancelar</button></div>
+</div></section>
+<section class="hidden" id="preferences"><div class="top"><h2 data-i="settings">Configuración</h2><button class="btn small" data-back="" data-i="back">Volver</button></div><label data-i="language" for="language">Idioma</label><p class="note" hidden="" id="releaseLegacyNotice"></p><select id="language"><option value="auto">🌐 Automático / Device</option><option value="es">Español</option><option value="en">English</option><option value="pt">Português</option><option value="fr">Français</option><option value="it">Italiano</option><option value="de">Deutsch</option></select>
+<div class="card" id="fontControls">
+<label data-i="fontSizeLabel" for="fontSize">Tamaño de letra</label>
+<input id="fontSize" max="180" min="100" step="10" type="range" value="100"/>
+<span id="fontSizeValue">100%</span>
+</div>
+<div class="card" id="freeSecurity" hidden><h3 data-i="sec270_41">Seguridad de acceso</h3><p data-i="freeNotice"></p><button class="btn primary" id="enableVault" data-i="enableVault">Activar protección cifrada</button></div><div class="card" id="pilotPinSettings"><h3 data-i="sec270_41">Seguridad de acceso</h3><p id="pilotPinState"></p><p class="muted" data-i="sec270_42">El PIN permite volver a una sesión abierta. Al cerrar completamente la bóveda se requiere la contraseña larga. El PIN no es la clave de cifrado.</p><button class="btn" data-i="sec270_43" id="pilotPinSetup">Establecer código personal</button> <button class="btn danger" data-i="sec270_45" hidden="" id="pilotPinDisable">Desactivar PIN</button> <button class="btn" data-i="sec270_21" hidden="" id="forgotPinSettings">Olvidé mi PIN</button><div hidden="" id="pilotPinForm" style="margin-top:12px"><div hidden="" id="pilotOldWrap"><label data-i="sec270_46" for="pilotOldPin">PIN vigente</label><input autocomplete="off" id="pilotOldPin" inputmode="numeric" type="password"/></div><div id="pilotNewWrap"><label data-i="sec270_47" for="pilotPinLength">Cantidad de dígitos</label><select id="pilotPinLength"><option data-i="sec270_29" value="4">4 dígitos</option><option data-i="sec270_30" value="6">6 dígitos</option></select><label data-i="sec270_31" for="pilotNewPin">Nuevo PIN</label><input autocomplete="off" id="pilotNewPin" inputmode="numeric" type="password"/><label data-i="sec270_48" for="pilotConfirmPin">Confirmar PIN</label><input autocomplete="off" id="pilotConfirmPin" inputmode="numeric" type="password"/></div><button class="btn primary" data-i="sec270_49" id="pilotPinSave">Confirmar</button> <button class="btn" data-i="sec270_35" id="pilotPinCancel">Cancelar</button></div><p id="pilotPinNotice" role="status"></p></div>
+<div class="card" id="pilotBackupCard" style="margin-top:14px;display:grid;gap:10px">
+<h3 data-i="bkTitle" style="margin:0">Respaldo local cifrado</h3>
+<p data-i="bkIntro">Guardá una copia cifrada de tus plegarias y agradecimientos. Conservá el archivo y su contraseña por separado.</p>
+<button class="btn primary" data-i="bkExport" id="bkExport" type="button">Crear copia de seguridad</button>
+<button class="btn" data-i="bkImport" id="bkImport" type="button">Restaurar copia de seguridad</button>
+<input accept=".json,application/json" hidden="" id="bkFile" type="file"/>
+<div hidden="" id="bkPanel">
+<p id="bkHelp"></p>
+<label data-i="bkPassword" for="bkPassword">Contraseña del respaldo</label>
+<input autocomplete="off" id="bkPassword" style="display:block;width:100%;padding:12px;font:inherit;border:1px solid #cbbda9;border-radius:12px;margin:8px 0" type="password"/>
+<div id="bkConfirmWrap"><label data-i="bkConfirm" for="bkConfirm">Confirmar contraseña</label><input autocomplete="off" id="bkConfirm" style="display:block;width:100%;padding:12px;font:inherit;border:1px solid #cbbda9;border-radius:12px;margin:8px 0" type="password"/></div>
+<button class="btn primary" data-i="bkExport" id="bkExecute" type="button">Crear copia de seguridad</button>
+<button class="btn" data-i="cancel" id="bkCancel" type="button">Cancelar</button>
+</div><p aria-live="polite" id="bkStatus" role="status"></p></div>
+<div class="card" id="feedbackCard" style="margin-top:14px;display:grid;gap:12px;">
+<h3 data-i="fbTitle" style="margin:0">Opiniones y sugerencias</h3>
+<p data-i="fbIntro" style="margin:0">Tu opinión nos importa.</p>
+<fieldset style="border:0;padding:0;margin:0;min-width:0">
+<legend data-i="fbRate">¿Cómo evaluás nuestra aplicación?</legend>
+<div aria-label="Evaluación" id="feedbackStars" role="group" style="display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-top:8px">
+<button aria-pressed="false" class="btn" data-feedback-star="1" style="min-width:44px;min-height:48px;padding:4px 6px;font-size:28px;color:#6c522b;line-height:1" type="button">☆</button><button aria-pressed="false" class="btn" data-feedback-star="2" style="min-width:44px;min-height:48px;padding:4px 6px;font-size:28px;color:#6c522b;line-height:1" type="button">☆</button><button aria-pressed="false" class="btn" data-feedback-star="3" style="min-width:44px;min-height:48px;padding:4px 6px;font-size:28px;color:#6c522b;line-height:1" type="button">☆</button><button aria-pressed="false" class="btn" data-feedback-star="4" style="min-width:44px;min-height:48px;padding:4px 6px;font-size:28px;color:#6c522b;line-height:1" type="button">☆</button><button aria-pressed="false" class="btn" data-feedback-star="5" style="min-width:44px;min-height:48px;padding:4px 6px;font-size:28px;color:#6c522b;line-height:1" type="button">☆</button>
+</div><p id="feedbackRating" role="status" style="text-align:center;margin:8px 0 0"></p>
+</fieldset>
+<label data-i="fbImprove" for="feedbackText">¿Cómo podemos mejorar?</label>
+<textarea aria-describedby="feedbackCount" data-placeholder="fbPlaceholder" id="feedbackText" placeholder="Escribí tu sugerencia aquí..." rows="3" style="min-height:90px;font:inherit"></textarea>
+<div aria-live="polite" class="muted" id="feedbackCount" style="text-align:right">0 / 100</div>
+<p class="note" data-i="fbPrivacy">Solo se incluirán la evaluación y la sugerencia. No se adjuntarán tus plegarias ni tus agradecimientos. El correo mostrará tu dirección al destinatario.</p>
+<button class="btn primary" data-i="fbPreview" disabled="" id="feedbackPreviewBtn" type="button">Revisar evaluación</button>
+<div hidden="" id="feedbackPreview" style="border:1px solid #cbbda9;border-radius:12px;padding:12px;overflow-wrap:anywhere">
+<h4 data-i="fbPreview" style="margin-top:0">Revisar evaluación</h4>
+<p><strong data-i="fbTo">Destinatario:</strong> misplegarias.app@gmail.com</p>
+<p id="feedbackPreviewText" style="white-space:pre-wrap"></p>
+<a class="btn primary" data-i="fbOpenGmail" id="feedbackGmail" rel="noopener noreferrer" style="display:inline-block;text-decoration:none;margin:4px 4px 4px 0" target="_blank">Abrir Gmail</a>
+<button class="btn" data-i="fbOpenMail" id="feedbackMail" type="button">Otra aplicación de correo</button>
+<p class="muted" data-i="fbMailHelp">Elegí Gmail en el navegador u otra aplicación de correo. Revisá el mensaje y envialo desde allí. Gmail requiere Internet y una cuenta de Google; si preferís, copiá el mensaje.</p>
+<button class="btn" data-i="fbCopy" id="feedbackCopy" type="button">Copiar mensaje</button>
+<p id="feedbackNotice" role="status"></p>
+</div>
+<button class="btn" data-i="cancel" id="feedbackCancel" type="button">Cancelar</button>
+</div>
+<div class="card" id="recommendCard" style="margin-top:14px;display:grid;gap:12px;">
+<h3 data-i="recTitle" style="margin:0">Compartí una bendición</h3>
+<p data-i="recInvite" style="margin:0">Si te gustó esta aplicación y te fue útil, compartila con tus familiares y amigos.</p>
+<strong data-i="recFree">Mis plegarias es gratuita.</strong>
+<button class="btn primary" data-i="recShare" id="recommendShare" type="button">Compartir Mis plegarias</button>
+<a class="btn" data-i="recWhatsApp" id="recommendWhatsApp" rel="noopener noreferrer" style="display:flex;align-items:center;justify-content:center;text-decoration:none" target="_blank">Compartir por WhatsApp</a>
+<button class="btn" data-i="recCopy" id="recommendCopy" type="button">Copiar enlace</button>
+<input aria-label="Enlace" hidden="" id="recommendLink" readonly="" style="width:100%;padding:12px;font:inherit;border:1px solid #cbbda9;border-radius:12px" value="https://1957roberto.github.io/mis-plegarias-beta/"/>
+<p class="muted" id="recommendStatus" role="status" style="margin:0"></p>
+<p class="muted" data-i="recNoads" style="margin:0">Sin anuncios · Sin suscripciones · Sin cuentas obligatorias.</p>
+<p class="muted" data-i="recPrivacy" style="margin:0">Solo se comparte el enlace público de la aplicación.</p>
+</div>
+<div class="card">
+<h3 data-i="aboutTitle">Acerca de Mis plegarias</h3>
+<p><strong data-i="aboutSubtitle">Un espacio personal de oración</strong></p>
+<p data-i="aboutIntro"></p>
+<p data-i="aboutPurpose"></p>
+<h3 data-i="aboutPrivacyTitle"></h3>
+<p data-i="aboutPrivacy"></p>
+<p><strong data-i="aboutImportant"></strong> <span data-i="aboutWarning"></span></p>
+<div class="author-credit" style="text-align:center;line-height:1.35;margin:16px 0 8px;">
+<p style="margin:0"><span data-i="creditLabel304">Autoría</span>: <strong>Roberto A. Gigliotti</strong></p>
+<p style="margin:2px 0"><em>«El pastor terrenal que continúa»</em></p>
+<p style="margin:0;font-size:.875rem">© 2026 — <span data-i="aboutRights">Todos los derechos reservados.</span></p>
+</div>
+<p data-i="aboutLegal"></p>
+</div></section>
+</main>
+<footer class="footer"><strong data-i="invite">Invitación opcional</strong><p data-i="channel">Reflexiones y mensajes de esperanza: El pastor terrenal que continúa (WhatsApp).</p><p><a class="channel-link" data-i="channelOpen" href="https://whatsapp.com/channel/0029VbCs8jo3wtb4uWKIyX2p" rel="noopener noreferrer" target="_blank">Visitar el canal de WhatsApp</a></p><p data-i="noads">Sin anuncios · Sin cuentas · Sin compartir plegarias</p></footer></div>
+<script src="app.js?v=beta2"></script></body></html>
